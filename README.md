@@ -12,8 +12,10 @@ I specialise in backend data integration and AI with Java, TypeScript or Python.
 
 ### Projects
 
+* [Website Framework](https://github.com/adam-stott-dev/website-framework): starts new websites in minutes on Astro, AWS Lambda, Cloudflare and Terraform
 * [Commute Planner](https://github.com/adam-stott-dev/commute-planner): compares park and ride with driving across Greater Manchester, with a public REST API
 * [Eufy TV Doorbell](https://github.com/adam-stott-dev/eufy-tv-doorbell): shows your doorbell's live video on Android TV when someone rings
+* [TV Spotlight](https://github.com/adam-stott-dev/TV-Spotlight): voice-first search for Android TV, finding apps, films and TV in one place
 * [Android App Auto Update](https://github.com/adam-stott-dev/android-app-auto-update): a Kotlin library that keeps sideloaded Android apps up to date
 
 ### Skills
